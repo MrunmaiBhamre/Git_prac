@@ -4,7 +4,7 @@ metadata:
   name: my-RC
 spec:
   replicas: 2
-  selctor:
+  selector:
     app: rc
   template:
     metadata:
@@ -20,7 +20,7 @@ spec:
 ---
 
 apiVersion: v1
-kind: service
+kind: Service
 metadata:
   name: rc-svc
 spec:
